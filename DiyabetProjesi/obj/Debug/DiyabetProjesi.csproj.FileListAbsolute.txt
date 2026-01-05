@@ -1,0 +1,10 @@
+C:\Users\Lenovo\Desktop\DiyabetProjesi\DiyabetProjesi\bin\Debug\DiyabetProjesi.exe.config
+C:\Users\Lenovo\Desktop\DiyabetProjesi\DiyabetProjesi\bin\Debug\DiyabetProjesi.exe
+C:\Users\Lenovo\Desktop\DiyabetProjesi\DiyabetProjesi\bin\Debug\DiyabetProjesi.pdb
+C:\Users\Lenovo\Desktop\DiyabetProjesi\DiyabetProjesi\obj\Debug\DiyabetProjesi.csproj.AssemblyReference.cache
+C:\Users\Lenovo\Desktop\DiyabetProjesi\DiyabetProjesi\obj\Debug\DiyabetProjesi.Form1.resources
+C:\Users\Lenovo\Desktop\DiyabetProjesi\DiyabetProjesi\obj\Debug\DiyabetProjesi.Properties.Resources.resources
+C:\Users\Lenovo\Desktop\DiyabetProjesi\DiyabetProjesi\obj\Debug\DiyabetProjesi.csproj.GenerateResource.cache
+C:\Users\Lenovo\Desktop\DiyabetProjesi\DiyabetProjesi\obj\Debug\DiyabetProjesi.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Desktop\DiyabetProjesi\DiyabetProjesi\obj\Debug\DiyabetProjesi.exe
+C:\Users\Lenovo\Desktop\DiyabetProjesi\DiyabetProjesi\obj\Debug\DiyabetProjesi.pdb
